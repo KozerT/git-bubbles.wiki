@@ -57,3 +57,17 @@ Every single team member MUST complete the following in the repository:
 **Only one team member** should submit this assignment for the group. The final submission must include:
 1. A link to the GitHub repository.
 2. A link to the live site hosted on GitHub Pages.
+
+
+***
+🫧 Something that we agreed on:
+
+## 🍼 Theme & Tone of Voice (TOV) 
+**What is TOV?** 
+TOV stands for "Tone of Voice." It simply means the personality and style of how we write our text and communicate with our users.
+
+**Our Theme: "Git for Babies" (Baby Steps)**
+We are explaining Git and GitHub so simply that even a baby could understand it! Git can be scary for beginners, so our goal is to make it as friendly, cute, and un-intimidating as possible.
+
+*   **How we write:** Use simple words, short sentences, and fun, easy-to-understand metaphors (e.g., "A commit is like taking a photo of your code"). Avoid overly complex technical jargon unless you immediately explain it in baby terms.
+*   **How it looks (Design):** The visual style will match this cute theme. Expect soft colors, big readable fonts, lots of rounded corners, and cute mascot avatars (like the Octocat) instead of serious corporate designs.
