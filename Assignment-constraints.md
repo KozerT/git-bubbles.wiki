@@ -1,4 +1,4 @@
-# Assignment: The Git Guide
+The Git Guide Assignment
 **Objective:** Test understanding of why and how to use Version Control Systems via a practical application of Git and GitHub.
 **Grade Scale:** Icke Godkänt (IG) / Godkänt (G). *Note: Every team member receives the same grade, regardless of individual contributions.*
 **The Task:** Create a multiple-page website explaining the basics of Git and GitHub to new developers. The design and content are entirely up to the team.
