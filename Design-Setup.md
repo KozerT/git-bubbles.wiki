@@ -4,7 +4,7 @@ This page contains all the information regarding the visual design, layout, and 
 
 ##   Figma Workspace
 All of our design work, components, and layouts will be managed in our shared Figma file. 
-**Access the official project design here:** [Git Guide Figma File](https://www.figma.com/design/dHBZ8of37LLvHD5QsGBL8K/Git?node-id=1-42&t=OZEm2WCbz3ubXcrq-1) 
+**Access the official project design here:** [Git Guide Figma File](https://www.figma.com/design/dHBZ8of37LLvHD5QsGBL8K/Git-Master?node-id=12-439&p=f) 
 
 ***
 
